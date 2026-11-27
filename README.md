@@ -1,5 +1,8 @@
 # 👋 Hello!
 
+> [!NOTE]
+> Formerly `@ag-adampike`. Same person, new handle as of November 2026.
+
 I'm **Adam**, or **Pike** (or **_"Adam Pike!"_** if I'm in trouble 😅). Thanks for stopping by! 
 
 ## 🧙🏻‍♂️ About me
